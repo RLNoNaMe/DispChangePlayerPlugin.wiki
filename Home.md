@@ -1,16 +1,15 @@
 # 目次
 
-* [本プラグインについて](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki)
-* [BakkesModのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)
-* [プラグインのダウンロード](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
-* [プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)
-* [プラグインの各項目について](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインの各項目について)
-* [プラグインのアップデート](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアップデート)
-* [プラグインのアンインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアンインストール)
-* [よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
-* [コミュニケーション・お問い合わせ先](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/コミュニケーションお問い合わせ先)
+[1. 本プラグインについて](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki)  
+[2. BakkesModのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)  
+[3. プラグインのダウンロード](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)  
+[4. プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)  
+[5. プラグインの各項目について](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインの各項目について)  
+[6. プラグインのアップデート](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアップデート)  
+[7. プラグインのアンインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアンインストール)  
+[8. よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
 
-# 本プラグインについて
+# 1. 本プラグインについて
 **DispChangePlayerPlugin**は**ロケットリーグ**のMODの1つ、**BakkesMod**のプラグインです。  
 プライベートマッチで交代する選手を決め、  
 画面上の表示エリアに名前を表示したり、OBSと連携するためテキストファイルを出力したりします。  
@@ -24,5 +23,5 @@
 
 **※そこそこテストを行ったので問題ないとは思いますが、趣味で作った都合上、ロケットリーグやお使いのPCの保証はいたしかねます。ご利用は自己責任でお願いいたします。何卒、ご了承いただきますようお願い申し上げます。**
 
-[→BakkesModのインストールへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)  
-[→プラグインのダウンロードへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
+[→2. BakkesModのインストールへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)  
+[→3. プラグインのダウンロードへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
