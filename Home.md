@@ -23,4 +23,4 @@
 **※そこそこテストを行ったので問題ないとは思いますが、趣味で作った都合上、ロケットリーグやお使いのPCの保証はいたしかねます。ご利用は自己責任でお願いいたします。何卒、ご了承いただきますようお願い申し上げます。**
 
 [→2. BakkesModのインストールへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)  
-[→3. プラグインのダウンロードへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
+[→3. プラグインのインストールへ進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)
