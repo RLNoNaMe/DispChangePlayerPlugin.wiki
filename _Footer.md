@@ -1,4 +1,4 @@
-コミュニケーション
+**Contact**
 | Name | Comment |
 | :---: | :--- |
 | [Twitter](https://twitter.com/azurehawk)| 中身のないことをつぶやいています。 ※アップデート情報も通知します。 |
