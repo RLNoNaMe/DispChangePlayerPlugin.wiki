@@ -1,15 +1,15 @@
 # DispChangePlayerPlugin
 ## 目次
 
-* [概要](#概要)
-* [0. BakkesModのインストール](#0-BakkesModのインストール)
-* [1. プラグインのダウンロード](#1-プラグインのダウンロード)
-* [2. プラグインのインストール](#2-プラグインのインストール)
-* [3. プラグインの各項目について](#3-プラグインの各項目について)
-* [4. プラグインのアップデート](#4-プラグインのアップデート)
-* [5. プラグインのアンインストール](#5-プラグインのアンインストール)
-* [6. よくある質問](#6-よくある質問)
-* [7. コミュニケーション・お問い合わせ先](#7-コミュニケーションお問い合わせ先)
+* [home](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki)
+* [BakkesModのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)
+* [プラグインのダウンロード](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
+* [プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)
+* [プラグインの各項目について](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインの各項目について)
+* [プラグインのアップデート](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアップデート)
+* [プラグインのアンインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアンインストール)
+* [よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
+* [コミュニケーション・お問い合わせ先](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/コミュニケーションお問い合わせ先)
 
 ## 概要
 **ロケットリーグ**のMODの1つ、**BakkesMod**のプラグインです。  
