@@ -1,5 +1,4 @@
-# DispChangePlayerPlugin
-## 目次
+# 目次
 
 * [home](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki)
 * [BakkesModのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)
@@ -11,7 +10,7 @@
 * [よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
 * [コミュニケーション・お問い合わせ先](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/コミュニケーションお問い合わせ先)
 
-## 概要
+# 本プラグインについて
 **ロケットリーグ**のMODの1つ、**BakkesMod**のプラグインです。  
 プライベートマッチで交代する選手を決め、画面上の表示エリアに名前を表示します。  
 交代選手の決定方法は4種から選べます。
