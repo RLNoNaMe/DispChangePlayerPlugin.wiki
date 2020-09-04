@@ -4,9 +4,8 @@
 [2. BakkesModのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/BakkesModのインストール)  
 [3. プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)  
 [4. プラグインの各項目について](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインの各項目について)  
-[5. プラグインのアップデート](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアップデート)  
+[5. よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
 [6. プラグインのアンインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのアンインストール)  
-[7. よくある質問](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
 
 # 1. 本プラグインについて
 **DispChangePlayerPlugin**は**ロケットリーグ**のMODの1つ、**BakkesMod**のプラグインです。  
