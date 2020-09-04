@@ -7,4 +7,4 @@
 **BakkesMod**をインストールし、**ロケットリーグ**で動作の確認ができましたら、  
 プラグインのダウンロードに進んでください。
 
-[→3. プラグインのダウンロード](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのダウンロード)
+[→3. プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)
