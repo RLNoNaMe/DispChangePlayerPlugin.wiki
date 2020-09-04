@@ -5,6 +5,6 @@
 * [BakkesModの紹介 Steamのみ](https://note.com/kanrarl/n/nffb6b89f1300)
 
 **BakkesMod**をインストールし、**ロケットリーグ**で動作の確認ができましたら、  
-プラグインのダウンロードに進んでください。
+プラグインのインストールに進んでください。
 
 [→3. プラグインのインストール](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/プラグインのインストール)
