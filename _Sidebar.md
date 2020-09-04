@@ -1,6 +1,6 @@
 ## 目次
 
-* [Home]()
+* [Home](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki)
 * [0. BakkesModのインストール](#0-BakkesModのインストール)
 * [1. プラグインのダウンロード](#1-プラグインのダウンロード)
 * [2. プラグインのインストール](#2-プラグインのインストール)
