@@ -2,8 +2,9 @@
 ダウンロードいただいたファイルの中に、テンプレートとなるOBSのシーンコレクションファイルがあります。  
 OBSのメニューの`シーンコレクション` -> `インポート`よりdispchangeplayerplugin.jsonファイルをインポートしてください。  
 
-## シーンコレクションについて
-`bakkesmod`フォルダ->`data`フォルダ->`dispchangeplayer`フォルダ内に勝利チーム、交代選手がテキストファイルで出力されます。  
+## シーンコレクションの初期設定
+`bakkesmod`フォルダ->`data`フォルダ->`dispchangeplayer`フォルダ内に、  
+勝利チーム、交代選手がテキストファイルで出力されます。  
 インポートしたシーンのテキストを右クリックし、プロパティから`ファイルからの読み取り`にチェックを入れ、  
 出力されたテキストファイルを下記のように設定してください。  
 **※テキストファイルは試合後に出力されるため、`dispchangeplayer`フォルダ、テキストファイルがない場合は適当に1試合終えてください。**
@@ -21,4 +22,3 @@ OBSのメニューの`シーンコレクション` -> `インポート`よりdis
 |rank_change_player_name_on_team_blue|rank_chagen_player_name_on_team_blue.txt|
 |rank_change_player_name_on_team_orange|rank_chagen_player_name_on_team_blue.txt|
 |change_low_score_player_name|change_low_score_player_name_on_lose_team.txt|
-
