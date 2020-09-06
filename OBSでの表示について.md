@@ -29,3 +29,5 @@ OBSのメニューの`シーンコレクション` -> `インポート`よりdis
 ## シーンの操作について
 ソースの目玉アイコンをクリックすることで、交代選手の表示を切り替えることができます。
 ![obs_3](https://raw.githubusercontent.com/RLNoNaMe/DispChangePlayerPlugin/master/wiki_img/obs_3.png)
+
+[→6. よくある質問に進む](https://github.com/RLNoNaMe/DispChangePlayerPlugin/wiki/よくある質問)
