@@ -22,3 +22,6 @@ OBSのメニューの`シーンコレクション` -> `インポート`よりdis
 |rank_change_player_name_on_team_blue|rank_chagen_player_name_on_team_blue.txt|
 |rank_change_player_name_on_team_orange|rank_chagen_player_name_on_team_blue.txt|
 |change_low_score_player_name|change_low_score_player_name_on_lose_team.txt|
+
+## シーンの操作について
+ソースの目玉アイコンをクリックして、表示切替を行ってください。
