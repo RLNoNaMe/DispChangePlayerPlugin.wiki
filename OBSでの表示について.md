@@ -1,6 +1,7 @@
 ## シーンコレクションのインポート
 ダウンロードいただいたファイルの中に、テンプレートとなるOBSのシーンコレクションファイルがあります。  
 OBSのメニューの`シーンコレクション` -> `インポート`よりdispchangeplayerplugin.jsonファイルをインポートしてください。  
+![obs_1](https://raw.githubusercontent.com/RLNoNaMe/DispChangePlayerPlugin/master/wiki_img/obs_1.png)
 
 ## シーンコレクションの初期設定
 `bakkesmod`フォルダ->`data`フォルダ->`dispchangeplayer`フォルダ内に、  
@@ -23,5 +24,8 @@ OBSのメニューの`シーンコレクション` -> `インポート`よりdis
 |rank_change_player_name_on_team_orange|rank_chagen_player_name_on_team_blue.txt|
 |change_low_score_player_name|change_low_score_player_name_on_lose_team.txt|
 
+![obs_2](https://raw.githubusercontent.com/RLNoNaMe/DispChangePlayerPlugin/master/wiki_img/obs_2.png)
+
 ## シーンの操作について
-ソースの目玉アイコンをクリックして、表示切替を行ってください。
+ソースの目玉アイコンをクリックすることで、交代選手の表示を切り替えることができます。
+![obs_3](https://raw.githubusercontent.com/RLNoNaMe/DispChangePlayerPlugin/master/wiki_img/obs_3.png)
